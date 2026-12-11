@@ -1,6 +1,7 @@
-class Solution:
-    def canMakeSubsequence(self, s: str, t: str) -> bool:
+class Solution(object):
+    def canMakeSubsequence(self, s, t):
         m = len(t)
+
         if len(s) > m:
             return False
 
