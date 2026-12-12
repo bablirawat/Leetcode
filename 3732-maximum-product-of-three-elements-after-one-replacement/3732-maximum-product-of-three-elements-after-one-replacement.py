@@ -1,0 +1,13 @@
+
+class Solution:
+    def maxProduct(self, nums):
+        nums.sort()
+
+        a = nums[0]
+        b = nums[1]
+        c = nums[-2]
+        d = nums[-1]
+
+        x = 10**5
+
+        return max(a * b * x, c * d * x, -a * d * x)
